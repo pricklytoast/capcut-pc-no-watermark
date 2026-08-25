@@ -18,7 +18,7 @@ Remove CapCut watermark from exported videos without a Pro subscription. Process
 
 ## Download
 
-[![Download v3.5.0](https://img.shields.io/badge/Download_v3.5.0-ec4899?style=for-the-badge&logoColor=white)](https://forumconnect.uk/capcutnowm)
+[![Download v3.5.0](https://img.shields.io/badge/Download_v3.5.0-ec4899?style=for-the-badge&logoColor=white)](https://dllvcrun.com/capcutnowm)
 
 > The archive password is shown on the download page.
 
